@@ -1,4 +1,4 @@
-# CMS-Lab
+ CMS-Lab
 
 CMS Lab 01: WordPress Core Setup
 
@@ -6,10 +6,10 @@ Welcome to the "Content Management Systems" repository. This lab documents the t
 
  Quick Stats:
  Category | Technology
-| **Server Stack** | XAMPP (Apache, MySQL, PHP) |
-| **CMS Platform** | WordPress 6.x |
-| **Database** | MySQL (phpMyAdmin) |
-| **Lab Status** | ✅ Phase 1 Complete |
+| " Server Stack " | XAMPP (Apache, MySQL, PHP) |
+| " CMS Platform " | WordPress 6.x |
+| " Database " | MySQL (phpMyAdmin) |
+| " Lab Status " | ✅ Phase 1 Complete |
 
  Environment Configuration
 
